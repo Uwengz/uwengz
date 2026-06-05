@@ -17,23 +17,25 @@
 
 ## 🙋‍♂️ About Me
 
-Saya Samuel Christian Yesaya, mahasiswa **Statistika** di **Universitas Negeri Jakarta** angkatan 2023 dengan ketertarikan kuat pada **Data Science**, **Machine Learning**, dan **Analisis Data**. Saya menikmati proses mengolah data dari awal hingga menghasilkan insight yang bermakna — mulai dari eksplorasi dan preprocessing, pembangunan model, hingga visualisasi hasil.
+I am **Samuel Christian Yesaya**, a Statistics undergraduate student at **Universitas Negeri Jakarta** (Class of 2023) with a strong interest in **Data Science**, **Machine Learning**, and **Data Analytics**.
 
-Saat ini saya aktif membangun portfolio proyek end-to-end di bidang data, mencakup topik seperti time series forecasting, data analytics pipeline, dan lain sebagainya. Saya percaya bahwa statistik dan pemrograman adalah kombinasi yang kuat untuk memahami dan memecahkan permasalahan nyata berbasis data.
+I enjoy transforming raw data into actionable insights through a complete analytical workflow—from data collection, cleaning, and exploratory analysis to predictive modeling, evaluation, and visualization. My focus is on applying statistical methods and programming techniques to solve real-world problems in a data-driven manner.
 
-🌐 Portfolio: [uwengz.github.io](https://uwengz.github.io)
+Currently, I am actively building an end-to-end data portfolio covering topics such as **time series forecasting**, **data analytics pipelines**, **business intelligence**, and **machine learning applications**. I believe that the combination of statistical thinking and computational skills provides a powerful foundation for extracting value from data and supporting informed decision-making.
+
+🌐 **Portfolio:** [uwengz.github.io](https://uwengz.github.io)
 
 ---
 
 ## 🧰 Tech Stack
 
-**Languages**
+### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-**Libraries & Frameworks**
+### Libraries & Frameworks
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -41,7 +43,7 @@ Saat ini saya aktif membangun portfolio proyek end-to-end di bidang data, mencak
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-02AE60?style=flat-square&logo=leaflet&logoColor=white)
 
-**Tools & Platforms**
+### Tools & Platforms
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
@@ -55,21 +57,48 @@ Saat ini saya aktif membangun portfolio proyek end-to-end di bidang data, mencak
 ## 📂 Featured Projects
 
 ### 🚲 [Seoul Bike Sharing Demand — Analytics Pipeline](https://github.com/Uwengz/Seoul-Bike-Sharing-Demand-Analysist)
-> End-to-end data analytics pipeline untuk permintaan bike sharing di Seoul.
-- Data warehousing dengan **SQL Server**
-- Dashboard interaktif menggunakan **Power BI**
-- Mencakup proses ETL, eksplorasi data, hingga visualisasi insight
 
-**Stack:** `T-SQL` `SQL Server` `Power BI`
+> An end-to-end data analytics pipeline focused on understanding bike-sharing demand patterns in Seoul.
+
+#### Key Highlights
+- Designed and implemented a data warehouse using **SQL Server**
+- Built interactive dashboards and reports with **Power BI**
+- Performed ETL processes, exploratory data analysis, and business insight generation
+- Developed a structured analytics workflow from raw data to decision-ready visualizations
+
+**Tech Stack:** `T-SQL` `SQL Server` `Power BI`
 
 ---
 
-### 🧠 [Analisis Faktor Sosial Ekonomi BPS terhadap IPM — MLP](https://github.com/Uwengz/analisis-faktor-sosial-ekonomi-ipm-mlp)
-> Analisis hubungan faktor sosial ekonomi BPS dengan Indeks Pembangunan Manusia menggunakan MLP Regressor.
-- Performa model: **R² = 0.955**
-- Eksplorasi data BPS, feature engineering, dan evaluasi model
+### 🧠 [Socioeconomic Factors and Human Development Index Analysis — MLP Regression](https://github.com/Uwengz/analisis-faktor-sosial-ekonomi-ipm-mlp)
 
-**Stack:** `Python` `Scikit-Learn` `Jupyter Notebook`
+> Machine learning project analyzing the relationship between socioeconomic indicators and the Human Development Index (HDI) using a Multilayer Perceptron (MLP) Regressor.
+
+#### Key Highlights
+- Achieved **R² = 0.955**
+- Conducted comprehensive exploratory data analysis and feature engineering
+- Developed and evaluated predictive models using socioeconomic data from Indonesia's Central Statistics Agency (BPS)
+- Applied machine learning techniques to identify key factors influencing HDI
+
+**Tech Stack:** `Python` `Scikit-Learn` `Jupyter Notebook`
+
+---
+
+## 🎯 Current Focus
+
+- Data Analytics & Business Intelligence
+- Machine Learning & Predictive Modeling
+- Time Series Forecasting
+- SQL-Based Data Warehousing
+- Dashboard Development with Power BI
+- End-to-End Data Science Projects
+
+---
+
+## 📫 Connect With Me
+
+- 🌐 Portfolio: https://uwengz.github.io
+- 💻 GitHub: https://github.com/Uwengz
 
 ---
 
