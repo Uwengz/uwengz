@@ -73,16 +73,6 @@ Saat ini saya aktif membangun portfolio proyek end-to-end di bidang data, mencak
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Uwengz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uwengz&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
----
-
 <p align="center">
   <i>"Data is not information, information is not knowledge, knowledge is not understanding, understanding is not wisdom."</i>
 </p>
